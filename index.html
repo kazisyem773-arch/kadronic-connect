@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071629">
+<title>Welcome | KADRONIC Technologies</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background:
+    radial-gradient(circle at 50% 35%, #123d68 0%, transparent 45%),
+    linear-gradient(145deg, #061426, #0a2340 55%, #061426);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 25px;
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+}
+
+.intro {
+  animation: intro 2s ease forwards;
+}
+
+.logo {
+  width: 155px;
+  height: 155px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 22px #00baff);
+  animation: logoGlow 1.8s ease-in-out infinite alternate;
+}
+
+.welcome {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: welcome 1s ease 1.8s forwards;
+}
+
+h1 {
+  font-size: 27px;
+  line-height: 1.35;
+  letter-spacing: 1.5px;
+  margin-bottom: 13px;
+}
+
+.tagline {
+  color: #4bdcff;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 34px;
+}
+
+.subtitle {
+  color: #c3d5e8;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.links {
+  display: grid;
+  gap: 14px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 17px;
+  border: 1px solid rgba(80, 200, 255, .35);
+  border-radius: 13px;
+  background: rgba(255,255,255,.07);
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  transition: .25s ease;
+  backdrop-filter: blur(12px);
+}
+
+.link:hover {
+  background: #087fc1;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,180,255,.25);
+}
+
+.whatsapp {
+  background: #087e65;
+  border-color: #20d6a3;
+}
+
+.footer {
+  color: #819db8;
+  font-size: 11px;
+  margin-top: 35px;
+  letter-spacing: 1px;
+}
+
+@keyframes intro {
+  0% { opacity: 0; transform: scale(.75); }
+  35% { opacity: 1; transform: scale(1.08); }
+  75% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(.9); }
+}
+
+@keyframes logoGlow {
+  from { filter: drop-shadow(0 0 8px #00aaff); }
+  to { filter: drop-shadow(0 0 28px #00d5ff); }
+}
+
+@keyframes welcome {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+  <div class="intro">
+    <img src="logo.png" class="logo"
+         alt="KADRONIC Technologies Logo">
+  </div>
+
+  <section class="welcome">
+    <h1>WELCOME TO<br>KADRONIC TECHNOLOGIES</h1>
+
+    <p class="tagline">TURNING IDEAS INTO INNOVATION</p>
+
+    <p class="subtitle">
+      Connect with us and explore our world of technology.
+    </p>
+
+    <div class="links">
+      <a class="link whatsapp"
+         href="https://wa.me/918050111705"
+         target="_blank">
+        WhatsApp Us
+      </a>
+
+      <a class="link"
+         href="https://www.instagram.com/kadronic_technologies/"
+         target="_blank">
+        Follow Us on Instagram
+      </a>
+
+      <a class="link"
+         href="https://kadronictechnologiesservices.vercel.app/"
+         target="_blank">
+        Visit Our Website
+      </a>
+    </div>
+
+    <p class="footer">
+      © KADRONIC TECHNOLOGIES
+    </p>
+  </section>
+
+</main>
+
+</body>
+</html>
